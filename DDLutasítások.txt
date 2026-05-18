@@ -1,0 +1,11 @@
+create database XX_kereskedes;
+create table auto 
+            (rendszam varchar(7) primary key,
+             marka varchar(15),
+             tipus varchar(20),
+             motor_telj int); 
+Szúrjuk be az üzembe helyezés dátumát:
+alter table auto add uzembehelyezes date;
+
+A típus 25 karakter legyen max
+alter table auto modify tipus varchar(25);

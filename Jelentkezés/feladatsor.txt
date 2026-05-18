@@ -1,0 +1,49 @@
+1. feladat
+Milyen szakok indulnak az elte 'IK' karán?
+SELECT nev FROM szak 
+WHERE kar = "IK";
+
+2. feladat
+Milyen "tanár" szakok indulnak az egyetemen 
+és mely karokon?? 
+(Szakok szerint rendezetten jelenítse meg!)
+SELECT nev, kar FROM szak
+WHERE nev LIKE "%tanar%"
+ORDER BY kar;
+
+3. feladat
+2010-ben mennyi hallgatót vettek fel a "BTK" 
+karára szakonként?
+SELECT szak.nev, jelentkezes.felvett
+FROM jelentkezes, szak
+WHERE szak.az = jelentkezes.szakaz 
+AND szak.kar = "BTK" AND jelenkezes.ev = 2010;
+
+4)
+Az egyes karokra hány embert vettek fel 2010 és 
+2012 között?
+5)
+Egyes szakokra mennyi volt a legmagasabb és 
+a legalacsonyabb felvételi pontszám 
+nappali tagozaton?
+(Csak azokat a szakokat jelenítse meg ahol
+a legalacsonyabb pontszám sem nulla!)
+(Csak azokat a szakokat jelenítse meg megyek
+legnagyobb pontszáma nagyobb, mint a egyetem
+átlag felvételi pontszáma)  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  

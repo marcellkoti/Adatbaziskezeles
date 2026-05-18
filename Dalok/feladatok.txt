@@ -1,0 +1,21 @@
+1)Készítsen lekérdezést, amely megadja a zenekarok nevét ábécé sorrendben
+
+
+2)A Top2000 lista többségében angol nyelvű dalokat tartalmaz. Készítsen lekérdezést, amely
+megadja azon dalokat, amelyeknek a címében a „love” szó (nem szórészlet) előfordul!
+Figyeljen arra, hogy az adott szó lehet önállóan a dal címe, illetve a dal címének elején,
+közepén vagy akár a végén is szerepelhet! A lekérdezés eredményeként az előadót, a dal
+címét és a megjelenés évét jelenítse meg, a megjelenés szerint csökkenő sorrendben!
+
+
+3)Egy nap körülbelül 285 dalt játszanak le a listából a rádióban. Készítsen lekérdezést, amely
+megadja, hogy 2019-ben mely dalokat játszották le december 31-én! (Feltételezve, hogy
+aznap 285 számot játszottak le.) A lekérdezésben a dal helyezését, előadóját, címét jelenítse
+meg a helyezések szerinti növekvő sorrendben! 
+
+
+4)Készítsen lekérdezést, melyben megadja, azon zenekarok nevét, melyeknek ötnél több számát is 
+játszották a rádiók!
+
+
+5)Listázza ki a évenként az első három helyezett dal előadóját, és a dal címét!

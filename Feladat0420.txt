@@ -1,0 +1,62 @@
+1) Listázza ki abc szerint visszafelé, hogy Pest
+megyéhez mely települések tartoznak!
+a)
+SELECT telepNev
+FROM telepulesek, megyek
+WHERE megyek.id = telepulesek.megyeId 
+      AND megyek.megyeNev = "Pest"
+ORDER BY 1 DESC;
+b)
+SELECT telepNev
+FROM telepulesek INNER JOIN megyek 
+     ON megyek.id = telepulesek.megyeId 
+WHERE megyek.megyeNev = "Pest"
+ORDER BY telepNev DESC;  
+
+2) Megyénként határozza meg, hány könyvtár van.
+SELECT megyek.megyeNev, COUNT(*) as Darab
+FROM (megyek INNER JOIN telepulesek 
+      on megyek.id = telepulesek.megyeId) 
+      INNER JOIN konyvtarak 
+      on konyvtarak.irsz = telepulesek.irsz 
+GROUP BY megyek.megyeNev
+      HAVING  Darab > 30
+ORDER BY 2 DESC
+
+3) Hány település van a "B" betűvel 
+   kezdődő megyékben? 
+SELECT megyek.megyeNev, COUNT(*) as Darab
+FROM (megyek INNER JOIN telepulesek 
+      on megyek.id = telepulesek.megyeId)
+WHERE megyek.megyeNev LIKE "B%"
+GROUP BY megyek.megyeNev
+ORDER BY 2
+
+4)Mely településeken van "Szakkönyvtár"?
+  Minden település egyszer jelenjen meg. 
+  SELECT DISTINCT telepNev
+  FROM telepulesek, konyvtarak
+  WHERE telepulesek.irsz = konyvtarak.irsz 
+  AND konyvtarNev LIKE "%Szakkönyvtár%"   
+  ORDER BY telepNev;
+
+
+Jelentkezesek / elte11D
+5) Szakonként átlagosan hányan 
+   jelentkeztek a "PPK" karra?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  

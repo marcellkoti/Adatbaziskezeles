@@ -1,0 +1,21 @@
+Lekérdezések
+1) Listázd ki a "B" betűvel kezdődő Megyék nevét abc rendben visszafelé.
+
+
+
+2) Listázd ki a Heves megyei "B" betűvel kezdődő települések nevét abc sorrendben
+
+
+3) Hány kerülete van Budapestnek?
+
+
+4) Megyénként hány település van az országban?
+
+
+
+5) Hol található az országban "Szabó Ervin Könyvtár"?
+ Írasd ki a település nevét és irányítószámát! 
+
+
+6) Településenként hány könytár van az országban? 
+Rendezd könyvtárak száma szerint  csökkenő sorrendbe! 

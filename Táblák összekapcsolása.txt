@@ -1,0 +1,35 @@
+Táblák összekapcsolása
+
+1. verzió
+
+SELECT * 
+FROM tábla1, tábla2
+WHERE tábla1.kulcs = tábla2.külsőkulcs;
+
+
+2.verzió
+a)
+SELECT *
+FROM tábla1 INNER JOIN tábla2 
+           ON tábla1.kulcs = tábla2.külsőkulcs;
+b)
+SELECT *
+FROM tábla1 LEFT/RIGHT JOIN tábla2 
+            ON tábla1.kulcs = tábla2.külsőkulcs;
+
+1) Hány főt vettek fel a BTK egyes szakaira 2012-ben?
+SELECT szak.nev, jelentkezes.felvettek
+FROM jelentkezes INNER JOIN szak
+                 ON jelentkezes.szakaz = szak.az
+WHERE jelentkezes.ev=2012 and szak.kar="BTK"
+
+2) Összesen hány fő jelentkezett 2010ben az IK-ra?
+SELECT SUM(felvett)/SUM(ossz)*100 as "2010-ben jelentkeztett aránya"
+FROM jelentkezes, szak
+WHERE jelentkezes.szakaz = szak.az AND 
+      jelentkezes.ev = 2010 AND
+      szak.kar = "IK" 
+3) Hány szakot indít a PPK?
+SELECT COUNT(*)
+FROM szak
+WHERE szak = "PPK"

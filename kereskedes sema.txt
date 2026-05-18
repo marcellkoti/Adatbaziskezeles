@@ -1,0 +1,9 @@
+Auto(rendszam /pk/,  marka,       tipus,    szin,      motor_telj)
+      char(7)      varchar(20) varchar(20) varchar(20),  smallint
+                    kötelező               silver        kötelező
+Vasarlo(szigsz/pk/,      Nev,      lakcim,      varos)
+        char(11)    varchar(30)   varchar(50)  varchar(20)    
+                    kötelező                   kötelező 
+Vasarlas(azon/pk/, auto/fk/,vasarlo/fk/, datum)
+         integer    char(7)  char(11)    date
+     auto_increment kötelező kötelező    current

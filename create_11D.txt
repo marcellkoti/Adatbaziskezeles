@@ -1,0 +1,42 @@
+Belépés a szerverre:
+mysql -u root -p
+
+CREATE
+Adatbázis:
+Create database <adatbázis neve>;
+
+Create database <adatbázis neve>
+       charset utf8
+       collate utf8_hungarian_ci;
+Create database mi_autoker
+       charset utf8
+       collate utf8_hungarian_ci;
+
+Tábla létrehozása:
+Create table <tábla neve> (
+       <mezőnév 1> <adattípus> <integritási feltétel>,
+       ...
+        
+        <tábla szintű integritási feltételek>);
+https://szit.hu/doku.php?id=oktatas:adatbazis-kezeles:mysql:mysql_jegyzet
+
+Integritási feltételek
+    Mező szintű:
+         primary key - 
+         foreign key references másik_tábla(kulcsmező)
+	 not null - 
+  	 default <érték> - 
+	 unique - 
+	 auto_increment
+    Tábla szintű:
+         primary key (mező1, mező2,...)
+	 mezőnév foreign key references másik_tábla(kulcsmező)
+
+
+         
+
+
+
+
+
+

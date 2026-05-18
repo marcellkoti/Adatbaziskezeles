@@ -1,0 +1,19 @@
+Hallgato: id (PK), v_nev, k_nev, email (UNIQUE), 
+	  szuletesi_datum, letrehozva
+Kurzus: id (PK), kod (UNIQUE), cim, kredit (CHECK>0), 
+        oktato, aktiv
+Jelentkezes: id (PK), hallgato_id (FK → Hallgato.id), 
+            kurzus_id (FK → Kurzus.id),
+            jelentkezett (DEFAULT CURRENT_DATE), 
+            allapot (ENUM), jegy (CHECK 1.0–5.0)
+
+https://szit.hu/doku.php?id=oktatas:adatbazis-kezeles:mysql:mysql_jegyzet
+
+create database felnottkepzes
+       charset=utf8
+       collate=utf8_hungarian_ci;
+
+
+
+
+
